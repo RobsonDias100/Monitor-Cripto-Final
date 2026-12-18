@@ -1,6 +1,6 @@
 # CriptoDuelo — Monitor de Criptomoedas (Versão Final)
 
-Este é um projeto full-stack de monitoramento de criptomoedas, desenvolvido como trabalho acadêmico, que integra um backend em Go, um coletor de dados em Rust e um aplicativo multiplataforma em Flutter.
+Este é um projeto full-stack de monitoramento de criptomoedas, desenvolvido para a disciplina de **Linguagens de Programação** no **semestre 2025.1** na **UNIFEI – Campus Itabira**, que integra um backend em Go, um coletor de dados em Rust e um aplicativo multiplataforma em Flutter.
 
 > [!NOTE]
 > **Evolução do Projeto:** Este repositório contém a **versão final completa** do sistema. O projeto evoluiu a partir do [**Protótipo Inicial / Prova de Conceito (Monitor_Cripto v1)**](https://github.com/RobsonDias100/Monitor_Cripto).
@@ -84,3 +84,14 @@ Utilizamos ChatGPT e Gemini como apoio em:
    b. Configuração de Go, Dart, Flutter e Firebase
 
    c. Aprimoramento e revisão do código
+
+---
+
+## 👥 Integrantes do Grupo
+
+- **Cristiane Teixeira Oliveira**
+- **Henrique Silva Lage**
+- **Ítalo de Paula Sevesquim**
+- **Robson Dias Carvalho Soares**
+
+> Trabalho acadêmico desenvolvido para a disciplina de **Linguagens de Programação** no **semestre 2025.1** — UNIFEI Campus Itabira.
